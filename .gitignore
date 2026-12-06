@@ -1,0 +1,27 @@
+node_modules
+dist
+dist-artifact
+*.tsbuildinfo
+.DS_Store
+coverage
+test-results
+.env
+.env.*
+
+# compras de vídeo ainda não importadas
+media-inbox/
+
+# prints de conferência e pacote zip (gerados localmente)
+print-*
+meu-ritmo-app.zip*
+
+# saídas de build do Capacitor (o projeto é só site por enquanto)
+android/.gradle
+android/build
+android/app/build
+android/app/src/main/assets/public
+android/capacitor-cordova-android-plugins
+ios/App/App/public
+ios/App/build
+ios/App/Pods
+ios/DerivedData
