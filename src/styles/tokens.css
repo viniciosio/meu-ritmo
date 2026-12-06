@@ -1,0 +1,91 @@
+/*
+ * FYTRO design tokens (lime edition) — source of truth: design-tokens/tokens.css + tokens.json.
+ * Dark is the default theme. The light theme is an opt-in preference (Perfil > Aparência).
+ */
+:root,
+:root[data-fytro-theme="dark"] {
+  /* Palette: charcoal surfaces + neon lime action color */
+  --fytro-bg: #0E0F0C;
+  --fytro-bg-secondary: #141512;
+  --fytro-surface: #191A17;
+  --fytro-card: #1F201D;
+  --fytro-card-hover: #282925;
+  --fytro-primary: #C5F03C;
+  --fytro-primary-hover: #AFD924;
+  --fytro-on-primary: #12160A;
+  --fytro-cyan: #ECFFAE;
+  --fytro-accent: #FF974A;
+  --fytro-success: #4ADE80;
+  --fytro-warning: #F5B942;
+  --fytro-danger: #F05B67;
+  --fytro-text-primary: #F4F6EF;
+  --fytro-text-secondary: #A6A99F;
+  --fytro-text-muted: #6F7268;
+  --fytro-border: rgba(255, 255, 255, 0.07);
+  --fytro-border-strong: rgba(255, 255, 255, 0.13);
+
+  --fytro-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px -12px rgba(0, 0, 0, 0.45);
+  --fytro-shadow-pop: 0 16px 48px -12px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.3);
+  --fytro-picker-filter: invert(0.8);
+  --fytro-glow-a: rgba(197, 240, 60, 0.07);
+  --fytro-glow-b: rgba(197, 240, 60, 0.035);
+
+  --fytro-font: "Roboto Variable", "Roboto", system-ui, sans-serif;
+  --fytro-radius-sm: 8px;
+  --fytro-radius-md: 10px;
+  --fytro-radius-lg: 12px;
+  --fytro-radius-card: 16px;
+
+  --fytro-space-1: 4px;
+  --fytro-space-2: 8px;
+  --fytro-space-3: 12px;
+  --fytro-space-4: 16px;
+  --fytro-space-5: 20px;
+  --fytro-space-6: 24px;
+  --fytro-space-8: 32px;
+
+  --fytro-motion-fast: 180ms;
+  --fytro-motion-normal: 220ms;
+  --fytro-motion-slow: 250ms;
+}
+
+:root[data-fytro-theme="light"] {
+  --fytro-bg: #F2F4EC;
+  --fytro-bg-secondary: #E8EBDF;
+  --fytro-surface: #FFFFFF;
+  --fytro-card: #FFFFFF;
+  --fytro-card-hover: #F5F7EF;
+  --fytro-primary: #5C7A00;
+  --fytro-primary-hover: #4B6500;
+  --fytro-on-primary: #F7FFE0;
+  --fytro-cyan: #8FB51A;
+  --fytro-accent: #D9701F;
+  --fytro-success: #15A15A;
+  --fytro-warning: #B9800F;
+  --fytro-danger: #D93C4A;
+  --fytro-text-primary: #15170F;
+  --fytro-text-secondary: #4E5245;
+  --fytro-text-muted: #6E7266;
+  --fytro-border: rgba(20, 22, 12, 0.09);
+  --fytro-border-strong: rgba(20, 22, 12, 0.16);
+  --fytro-shadow-card: 0 1px 2px rgba(7, 17, 31, 0.06), 0 8px 24px -14px rgba(7, 17, 31, 0.18);
+  --fytro-shadow-pop: 0 16px 48px -12px rgba(7, 17, 31, 0.25), 0 2px 6px rgba(7, 17, 31, 0.08);
+  --fytro-picker-filter: none;
+  --fytro-glow-a: rgba(140, 180, 20, 0.10);
+  --fytro-glow-b: rgba(140, 180, 20, 0.05);
+}
+
+/*
+ * Unlayered on purpose: these must win over any host reset (embedded pages ship their own
+ * unlayered base styles, which beat Tailwind's @layer base).
+ */
+html:root {
+  background-color: var(--fytro-bg);
+  color-scheme: dark;
+}
+html:root[data-fytro-theme="light"] { color-scheme: light; }
+html:root body {
+  background-color: var(--fytro-bg);
+  color: var(--fytro-text-primary);
+  font-family: var(--fytro-font);
+}

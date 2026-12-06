@@ -1,0 +1,47 @@
+{
+  "_sobre": "Observações de compra por exercício (lista de compra da Calistenia em casa). 'ref' = página do fornecedor já localizada; confira o vídeo antes de pagar.",
+  "cal-pushup": {
+    "ref": "https://gymvisual.com/videos/936-push-up.html",
+    "note": ""
+  },
+  "cal-side-leg-raise": {
+    "ref": "https://gymvisual.com/videos/25875-side-lying-leg-raise.html",
+    "note": ""
+  },
+  "cal-wall-pushup": {
+    "ref": "https://gymvisual.com/animated-gifs/5602-push-up-wall-female.html",
+    "note": "Achei a versão em GIF; procure a mesma em vídeo."
+  },
+  "cal-diamond-pushup": {
+    "ref": "https://gymvisual.com/animated-gifs/1776-diamond-push-up.html",
+    "note": "Achei a versão em GIF; procure a mesma em vídeo. Não use a versão de joelhos nem na parede."
+  },
+  "cal-knee-raise": {
+    "ref": "https://gymvisual.com/videos/19022-lying-knee-raise-male.html",
+    "note": "Mais próximo encontrado (sobe os dois joelhos). O ideal é a versão alternada, deitado de costas."
+  },
+  "cal-bicycle-crunch": {
+    "ref": "https://gymvisual.com/animated-gifs/15580-bicycle-crunch-male.html",
+    "note": "Achei em GIF; procure em vídeo. Não use a versão com elástico."
+  },
+  "cal-alternating-lunge": {
+    "ref": "",
+    "note": "O exercício é afundo PARA TRÁS (passo atrás), alternando as pernas."
+  },
+  "cal-pause-squat": {
+    "ref": "",
+    "note": "Não precisa comprar: use o mesmo arquivo do Agachamento livre (cal-squat-basic)."
+  },
+  "cal-bottle-curl": {
+    "ref": "",
+    "note": "Não há versão com garrafas: a rosca com halteres em pé mostra o mesmo movimento."
+  },
+  "cal-glute-bridge": {
+    "ref": "",
+    "note": "Versão só com o peso do corpo (sem barra, elástico ou peso)."
+  },
+  "cal-crunch": {
+    "ref": "",
+    "note": "Abdominal curto no chão, joelhos flexionados."
+  }
+}

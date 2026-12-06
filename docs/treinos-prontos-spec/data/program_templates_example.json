@@ -1,0 +1,141 @@
+[
+  {
+    "id": "home_full_body_beginner_3d",
+    "name": "Full Body em Casa — 3 dias",
+    "description": "Programa introdutório de corpo inteiro, com sessões em dias alternados.",
+    "modality": "home_workout",
+    "split": "full_body",
+    "level": "beginner",
+    "environment": "home",
+    "weeklyFrequency": 3,
+    "estimatedMinutesPerSession": 35,
+    "equipment": [],
+    "tags": [
+      "sem equipamentos",
+      "corpo inteiro",
+      "iniciante"
+    ],
+    "contentReviewStatus": "draft",
+    "version": 1,
+    "days": [
+      {
+        "id": "a",
+        "label": "A",
+        "focus": "Corpo inteiro",
+        "exercises": [
+          {
+            "exerciseId": "bodyweight_squat",
+            "order": 1,
+            "sets": 2,
+            "reps": "8–12",
+            "restSeconds": 90
+          },
+          {
+            "exerciseId": "incline_push_up",
+            "order": 2,
+            "sets": 2,
+            "reps": "6–10",
+            "restSeconds": 90,
+            "notes": "Usar apoio firme e estável."
+          },
+          {
+            "exerciseId": "glute_bridge",
+            "order": 3,
+            "sets": 2,
+            "reps": "10–15",
+            "restSeconds": 60
+          },
+          {
+            "exerciseId": "bird_dog",
+            "order": 4,
+            "sets": 2,
+            "reps": "8–10 por lado",
+            "restSeconds": 60
+          },
+          {
+            "exerciseId": "plank",
+            "order": 5,
+            "sets": 2,
+            "reps": "15–25 segundos",
+            "restSeconds": 60
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "B",
+        "focus": "Corpo inteiro",
+        "exercises": [
+          {
+            "exerciseId": "reverse_lunge",
+            "order": 1,
+            "sets": 2,
+            "reps": "6–10 por lado",
+            "restSeconds": 90
+          },
+          {
+            "exerciseId": "incline_push_up",
+            "order": 2,
+            "sets": 2,
+            "reps": "6–10",
+            "restSeconds": 90
+          },
+          {
+            "exerciseId": "dead_bug",
+            "order": 3,
+            "sets": 2,
+            "reps": "8–10 por lado",
+            "restSeconds": 60
+          },
+          {
+            "exerciseId": "calf_raise",
+            "order": 4,
+            "sets": 2,
+            "reps": "12–15",
+            "restSeconds": 60
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "C",
+        "focus": "Corpo inteiro",
+        "exercises": [
+          {
+            "exerciseId": "bodyweight_squat",
+            "order": 1,
+            "sets": 2,
+            "reps": "8–12",
+            "restSeconds": 90
+          },
+          {
+            "exerciseId": "glute_bridge",
+            "order": 2,
+            "sets": 2,
+            "reps": "12–15",
+            "restSeconds": 60
+          },
+          {
+            "exerciseId": "bird_dog",
+            "order": 3,
+            "sets": 2,
+            "reps": "8–10 por lado",
+            "restSeconds": 60
+          },
+          {
+            "exerciseId": "plank",
+            "order": 4,
+            "sets": 2,
+            "reps": "15–25 segundos",
+            "restSeconds": 60
+          }
+        ]
+      }
+    ],
+    "safetyNotes": [
+      "Ajustar amplitude e repetições à capacidade individual.",
+      "Interromper o exercício se houver dor aguda ou mal-estar.",
+      "Este é um modelo ilustrativo e deve ser revisado por profissional qualificado."
+    ]
+  }
+]

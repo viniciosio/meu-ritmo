@@ -1,0 +1,84 @@
+[
+  {
+    "id": "hypertrophy",
+    "name": "Hipertrofia",
+    "splits": [
+      "abc",
+      "abcd",
+      "abcde",
+      "upper_lower",
+      "ppl"
+    ]
+  },
+  {
+    "id": "weight_loss",
+    "name": "Emagrecimento",
+    "splits": [
+      "full_body",
+      "abc",
+      "circuit"
+    ]
+  },
+  {
+    "id": "conditioning",
+    "name": "Condicionamento",
+    "splits": [
+      "full_body",
+      "circuit"
+    ]
+  },
+  {
+    "id": "strength",
+    "name": "Força",
+    "splits": [
+      "full_body",
+      "upper_lower"
+    ]
+  },
+  {
+    "id": "beginner",
+    "name": "Iniciantes",
+    "splits": [
+      "full_body"
+    ]
+  },
+  {
+    "id": "intermediate",
+    "name": "Intermediários",
+    "splits": [
+      "abc",
+      "upper_lower",
+      "ppl"
+    ]
+  },
+  {
+    "id": "advanced",
+    "name": "Avançados",
+    "splits": [
+      "abcde",
+      "ppl",
+      "upper_lower"
+    ]
+  },
+  {
+    "id": "home_workout",
+    "name": "Treino em Casa",
+    "splits": [
+      "full_body",
+      "upper_lower",
+      "abc",
+      "ppl",
+      "circuit",
+      "mobility_core"
+    ]
+  },
+  {
+    "id": "general_fitness",
+    "name": "Musculação geral",
+    "splits": [
+      "full_body",
+      "abc",
+      "upper_lower"
+    ]
+  }
+]

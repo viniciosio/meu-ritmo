@@ -1,0 +1,271 @@
+{
+  "id": "home-calisthenics",
+  "name": "Calistenia em casa",
+  "category": "home-workout",
+  "description": "Programas de treinamento em casa utilizando o peso corporal e, quando apropriado, objetos domésticos comuns com orientações de segurança.",
+  "programs": [
+    {
+      "id": "full-body-beginner",
+      "name": "Corpo inteiro",
+      "subtitle": "Comece do zero",
+      "level": "beginner",
+      "durationMinutes": 25,
+      "weeklyFrequency": 3,
+      "objective": "Desenvolver força e resistência geral com movimentos básicos.",
+      "exerciseList": [
+        {
+          "exerciseId": "squat-basic",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "wall-pushup",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "glute-bridge",
+          "sets": 3,
+          "reps": 15,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 3,
+          "durationSeconds": 20,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "jumping-jack",
+          "sets": 3,
+          "durationSeconds": 30,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "alternating-lunge",
+          "sets": 2,
+          "reps": 10,
+          "repsPerSide": true,
+          "restSeconds": 60
+        }
+      ],
+      "safetyNotice": [
+        "Faça aquecimento leve antes de começar.",
+        "Adapte os movimentos ao seu nível e mantenha a técnica.",
+        "Deixe dias de recuperação entre sessões que trabalhem o corpo inteiro."
+      ]
+    },
+    {
+      "id": "full-body-intermediate",
+      "name": "Força e resistência",
+      "subtitle": "Evolua com controle",
+      "level": "intermediate",
+      "durationMinutes": 35,
+      "weeklyFrequency": 3,
+      "objective": "Desenvolver força e resistência muscular com exercícios de peso corporal.",
+      "exerciseList": [
+        {
+          "exerciseId": "pushup",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "pause-squat",
+          "sets": 3,
+          "reps": 15,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "alternating-lunge",
+          "sets": 3,
+          "reps": 12,
+          "repsPerSide": true,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 3,
+          "durationSeconds": 30,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "diamond-pushup",
+          "sets": 2,
+          "reps": 8,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "bicycle-crunch",
+          "sets": 3,
+          "reps": 15,
+          "restSeconds": 45
+        }
+      ],
+      "safetyNotice": [
+        "Escolha a adaptação mais fácil se ainda não domina o movimento.",
+        "Reduza repetições se perder a técnica.",
+        "Não é necessário treinar até a falha."
+      ]
+    },
+    {
+      "id": "upper-body",
+      "name": "Membros superiores",
+      "subtitle": "Peito, braços e costas",
+      "level": "beginner",
+      "durationMinutes": 25,
+      "weeklyFrequency": 2,
+      "objective": "Fortalecer a parte superior do corpo com movimentos acessíveis.",
+      "exerciseList": [
+        {
+          "exerciseId": "pushup",
+          "sets": 3,
+          "reps": 8,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "wall-pushup",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "superman",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "bottle-curl",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 3,
+          "durationSeconds": 20,
+          "restSeconds": 45
+        }
+      ],
+      "safetyNotice": [
+        "Comece com carga muito leve nas garrafas.",
+        "Use recipientes íntegros e bem fechados.",
+        "Dê tempo de recuperação aos músculos entre sessões."
+      ]
+    },
+    {
+      "id": "legs-glutes",
+      "name": "Pernas e glúteos",
+      "subtitle": "Fortalecimento da parte inferior",
+      "level": "beginner",
+      "durationMinutes": 30,
+      "weeklyFrequency": 2,
+      "objective": "Fortalecer pernas e glúteos com exercícios de peso corporal.",
+      "exerciseList": [
+        {
+          "exerciseId": "squat-basic",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "glute-bridge",
+          "sets": 3,
+          "reps": 15,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "alternating-lunge",
+          "sets": 3,
+          "reps": 8,
+          "repsPerSide": true,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "sumo-squat",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 60
+        },
+        {
+          "exerciseId": "calf-raise",
+          "sets": 3,
+          "reps": 15,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "side-leg-raise",
+          "sets": 2,
+          "reps": 12,
+          "repsPerSide": true,
+          "restSeconds": 45
+        }
+      ],
+      "additionalEquipment": [
+        {
+          "name": "Mochila com livros",
+          "usage": "Pode adicionar resistência leve em exercícios adequados quando a técnica estiver consistente. Ajuste bem as alças e distribua o peso."
+        },
+        {
+          "name": "Cadeira firme",
+          "usage": "Pode servir como referência ou apoio leve de equilíbrio. Encoste-a na parede; não suba nela."
+        }
+      ],
+      "safetyNotice": [
+        "Verifique se o piso está seco e estável.",
+        "Não use cadeiras com rodinhas ou móveis instáveis.",
+        "Aumente a carga gradualmente e somente se conseguir manter a técnica."
+      ]
+    },
+    {
+      "id": "core-abs",
+      "name": "Abdominal e core",
+      "subtitle": "Estabilidade e controle corporal",
+      "level": "beginner",
+      "durationMinutes": 20,
+      "weeklyFrequency": 2,
+      "objective": "Trabalhar estabilidade e controle do tronco.",
+      "exerciseList": [
+        {
+          "exerciseId": "plank",
+          "sets": 3,
+          "durationSeconds": 20,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "crunch",
+          "sets": 3,
+          "reps": 12,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "bicycle-crunch",
+          "sets": 2,
+          "reps": 10,
+          "repsPerSide": true,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "knee-raise",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 45
+        },
+        {
+          "exerciseId": "side-plank",
+          "sets": 2,
+          "durationSeconds": 15,
+          "restSeconds": 45
+        }
+      ],
+      "safetyNotice": [
+        "Respire normalmente durante os exercícios.",
+        "Evite movimentos bruscos ou que causem desconforto na lombar.",
+        "Interrompa se sentir dor."
+      ]
+    }
+  ]
+}

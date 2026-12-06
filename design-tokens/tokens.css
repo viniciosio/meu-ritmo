@@ -1,0 +1,40 @@
+:root {
+  --fytro-bg: #0E0F0C;
+  --fytro-bg-secondary: #141512;
+  --fytro-surface: #191A17;
+  --fytro-card: #1F201D;
+  --fytro-card-hover: #282925;
+  --fytro-primary: #C5F03C;
+  --fytro-primary-hover: #AFD924;
+  --fytro-on-primary: #12160A;
+  --fytro-cyan: #ECFFAE;
+  --fytro-accent: #FF974A;
+  --fytro-success: #4ADE80;
+  --fytro-warning: #F5B942;
+  --fytro-danger: #F05B67;
+  --fytro-text-primary: #F4F6EF;
+  --fytro-text-secondary: #A6A99F;
+  --fytro-text-muted: #6F7268;
+  --fytro-border: rgba(255, 255, 255, 0.07);
+
+  --fytro-font: "Roboto", sans-serif;
+  --fytro-radius-sm: 8px;
+  --fytro-radius-md: 10px;
+  --fytro-radius-lg: 12px;
+  --fytro-radius-card: 16px;
+
+  --fytro-space-1: 4px;
+  --fytro-space-2: 8px;
+  --fytro-space-3: 12px;
+  --fytro-space-4: 16px;
+  --fytro-space-5: 20px;
+  --fytro-space-6: 24px;
+  --fytro-space-8: 32px;
+
+  --fytro-motion-fast: 180ms;
+  --fytro-motion-normal: 220ms;
+  --fytro-motion-slow: 250ms;
+}
+
+html { font-family: var(--fytro-font); }
+body { background: var(--fytro-bg); color: var(--fytro-text-primary); }

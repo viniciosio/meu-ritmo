@@ -1,0 +1,604 @@
+{
+  "exercises": [
+    {
+      "id": "squat-basic",
+      "name": "Agachamento livre",
+      "category": "pernas",
+      "muscleGroups": [
+        "quadriceps",
+        "gluteos"
+      ],
+      "difficulty": "beginner",
+      "description": "Agachamento utilizando o peso do próprio corpo.",
+      "execution": [
+        "Fique em pé com os pés aproximadamente na largura dos ombros.",
+        "Leve o quadril para trás e flexione os joelhos.",
+        "Desça apenas até onde consiga manter o controle.",
+        "Empurre o chão e retorne à posição inicial."
+      ],
+      "equipment": [
+        {
+          "name": "Cadeira firme",
+          "purpose": "Pode servir como referência de profundidade ou apoio leve para equilíbrio.",
+          "safety": "Encoste-a na parede; não suba nela nem use cadeira com rodinhas."
+        }
+      ],
+      "adaptations": {
+        "easier": "Faça uma amplitude menor ou sente e levante de uma cadeira firme encostada na parede.",
+        "harder": "Segure uma mochila bem ajustada com carga leve, somente se a técnica estiver consistente."
+      },
+      "safety": [
+        "Mantenha os pés apoiados.",
+        "Evite deixar os joelhos caírem para dentro.",
+        "Não force a profundidade."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "wall-pushup",
+      "name": "Flexão na parede",
+      "category": "peito",
+      "muscleGroups": [
+        "peitoral",
+        "triceps",
+        "ombros"
+      ],
+      "difficulty": "beginner",
+      "description": "Flexão adaptada com as mãos apoiadas na parede.",
+      "execution": [
+        "Apoie as mãos na parede na altura do peito.",
+        "Afaste os pés até encontrar uma inclinação confortável.",
+        "Flexione os cotovelos aproximando o peito da parede.",
+        "Empurre a parede para retornar."
+      ],
+      "equipment": [
+        {
+          "name": "Parede firme",
+          "purpose": "Superfície de apoio para a flexão.",
+          "safety": "Use uma parede seca, firme e livre de objetos."
+        }
+      ],
+      "adaptations": {
+        "easier": "Aproxime os pés da parede.",
+        "harder": "Afaste um pouco mais os pés, sem perder o alinhamento."
+      },
+      "safety": [
+        "Mantenha o corpo alinhado.",
+        "Não force os ombros ou punhos."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Elevação de quadril",
+      "category": "gluteos",
+      "muscleGroups": [
+        "gluteos",
+        "posterior"
+      ],
+      "difficulty": "beginner",
+      "description": "Exercício de fortalecimento dos glúteos realizado no chão.",
+      "execution": [
+        "Deite de costas com os joelhos flexionados e pés apoiados.",
+        "Contraia os glúteos e eleve o quadril.",
+        "Faça uma breve pausa sem arquear a lombar.",
+        "Desça lentamente."
+      ],
+      "equipment": [
+        {
+          "name": "Tapete antiderrapante",
+          "purpose": "Oferece conforto no chão.",
+          "safety": "Verifique se o tapete não desliza."
+        }
+      ],
+      "adaptations": {
+        "easier": "Eleve o quadril com amplitude menor.",
+        "harder": "Faça uma pausa de dois segundos no alto."
+      },
+      "safety": [
+        "Evite arquear excessivamente a lombar.",
+        "Mantenha o pescoço relaxado."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "plank",
+      "name": "Prancha abdominal",
+      "category": "abdomen",
+      "muscleGroups": [
+        "abdomen",
+        "core"
+      ],
+      "difficulty": "beginner",
+      "description": "Exercício isométrico para fortalecimento do core.",
+      "execution": [
+        "Apoie os antebraços e os joelhos ou pontas dos pés no chão.",
+        "Alinhe cabeça, tronco e quadril.",
+        "Contraia levemente o abdômen e respire normalmente.",
+        "Mantenha pelo tempo indicado."
+      ],
+      "equipment": [
+        {
+          "name": "Tapete antiderrapante",
+          "purpose": "Conforto para os antebraços.",
+          "safety": "Use uma superfície estável."
+        }
+      ],
+      "adaptations": {
+        "easier": "Apoie os joelhos no chão.",
+        "harder": "Aumente gradualmente o tempo, mantendo a técnica."
+      },
+      "safety": [
+        "Não deixe o quadril afundar.",
+        "Não prenda a respiração."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "jumping-jack",
+      "name": "Polichinelo",
+      "category": "cardio",
+      "muscleGroups": [
+        "corpo_inteiro"
+      ],
+      "difficulty": "beginner",
+      "description": "Movimento cardiovascular com abertura e fechamento de braços e pernas.",
+      "execution": [
+        "Comece em pé com os pés unidos.",
+        "Afaste os pés enquanto eleva os braços.",
+        "Retorne à posição inicial de forma controlada.",
+        "Repita em ritmo confortável."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça passos laterais alternados sem saltar.",
+        "harder": "Aumente gradualmente o ritmo, se estiver confortável."
+      },
+      "safety": [
+        "Use piso seco e antiderrapante.",
+        "Mantenha espaço livre ao redor."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "alternating-lunge",
+      "name": "Afundo alternado",
+      "category": "pernas",
+      "muscleGroups": [
+        "quadriceps",
+        "gluteos"
+      ],
+      "difficulty": "beginner",
+      "description": "Movimento unilateral para pernas e glúteos.",
+      "execution": [
+        "Fique em pé com os pés afastados na largura do quadril.",
+        "Dê um passo para trás.",
+        "Flexione os joelhos dentro de uma amplitude confortável.",
+        "Retorne e alterne as pernas."
+      ],
+      "equipment": [
+        {
+          "name": "Parede",
+          "purpose": "Pode oferecer apoio leve para equilíbrio.",
+          "safety": "Não use objetos móveis ou instáveis como apoio."
+        }
+      ],
+      "adaptations": {
+        "easier": "Faça um passo menor e reduza a amplitude, usando apoio firme se necessário.",
+        "harder": "Aumente gradualmente a amplitude mantendo equilíbrio."
+      },
+      "safety": [
+        "Mantenha o tronco estável.",
+        "Não force os joelhos."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "pushup",
+      "name": "Flexão tradicional",
+      "category": "peito",
+      "muscleGroups": [
+        "peitoral",
+        "triceps",
+        "ombros"
+      ],
+      "difficulty": "intermediate",
+      "description": "Flexão de braços utilizando o peso corporal.",
+      "execution": [
+        "Apoie as mãos no chão um pouco além da largura dos ombros.",
+        "Estenda as pernas e alinhe o corpo.",
+        "Flexione os cotovelos de forma controlada.",
+        "Empurre o chão para retornar."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça a flexão com os joelhos apoiados ou na parede.",
+        "harder": "Aumente gradualmente as repetições sem perder a técnica."
+      },
+      "safety": [
+        "Mantenha o corpo alinhado.",
+        "Não sacrifique a técnica para completar repetições."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "pause-squat",
+      "name": "Agachamento com pausa",
+      "category": "pernas",
+      "muscleGroups": [
+        "quadriceps",
+        "gluteos"
+      ],
+      "difficulty": "intermediate",
+      "description": "Agachamento com breve pausa na posição inferior.",
+      "execution": [
+        "Faça um agachamento controlado.",
+        "Pause brevemente em uma posição confortável.",
+        "Retorne à posição inicial."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça agachamento livre sem pausa.",
+        "harder": "Aumente ligeiramente a duração da pausa."
+      },
+      "safety": [
+        "Não force a profundidade.",
+        "Mantenha os pés firmes."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "diamond-pushup",
+      "name": "Flexão com mãos próximas",
+      "category": "bracos",
+      "muscleGroups": [
+        "triceps",
+        "peitoral"
+      ],
+      "difficulty": "advanced",
+      "description": "Flexão com posicionamento mais fechado das mãos; exige boa capacidade de flexão.",
+      "execution": [
+        "Apoie as mãos em posição próxima, mas confortável para os punhos.",
+        "Mantenha o corpo alinhado.",
+        "Flexione os cotovelos de forma controlada.",
+        "Empurre o chão para retornar."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça uma flexão na parede com as mãos um pouco mais próximas.",
+        "harder": "Experimente a versão no chão apenas se dominar a execução."
+      },
+      "safety": [
+        "Não force os punhos ou ombros.",
+        "Não aproxime as mãos além do confortável."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": "Abdominal bicicleta",
+      "category": "abdomen",
+      "muscleGroups": [
+        "abdomen",
+        "obliquos"
+      ],
+      "difficulty": "intermediate",
+      "description": "Exercício abdominal com alternância de pernas e tronco.",
+      "execution": [
+        "Deite de costas com os joelhos flexionados e mãos próximas à cabeça.",
+        "Eleve os pés se conseguir manter a lombar confortável.",
+        "Aproxime o cotovelo do joelho oposto sem puxar a cabeça.",
+        "Alterne os lados com controle."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Mantenha os pés no chão e faça movimentos curtos.",
+        "harder": "Aumente gradualmente as repetições mantendo o controle."
+      },
+      "safety": [
+        "Não puxe a cabeça com as mãos.",
+        "Evite movimentos bruscos."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "category": "costas",
+      "muscleGroups": [
+        "costas",
+        "gluteos"
+      ],
+      "difficulty": "beginner",
+      "description": "Extensão leve e controlada realizada deitado de barriga para baixo.",
+      "execution": [
+        "Deite de barriga para baixo com os braços à frente.",
+        "Eleve levemente um braço e a perna oposta, ou ambos se confortável.",
+        "Faça uma pausa curta.",
+        "Retorne lentamente."
+      ],
+      "equipment": [
+        {
+          "name": "Tapete",
+          "purpose": "Oferece conforto durante o exercício.",
+          "safety": "Use uma superfície estável."
+        }
+      ],
+      "adaptations": {
+        "easier": "Eleve somente um braço ou uma perna por vez.",
+        "harder": "Faça pequenas pausas mantendo a amplitude confortável."
+      },
+      "safety": [
+        "Não force a extensão da lombar.",
+        "Use movimentos pequenos e controlados."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "calf-raise",
+      "name": "Elevação de panturrilha",
+      "category": "pernas",
+      "muscleGroups": [
+        "panturrilhas"
+      ],
+      "difficulty": "beginner",
+      "description": "Elevação dos calcanhares em pé.",
+      "execution": [
+        "Fique em pé com os pés paralelos.",
+        "Eleve os calcanhares lentamente.",
+        "Faça uma breve pausa no alto.",
+        "Retorne ao chão com controle."
+      ],
+      "equipment": [
+        {
+          "name": "Parede",
+          "purpose": "Pode oferecer apoio para equilíbrio.",
+          "safety": "Não use móveis instáveis como apoio."
+        }
+      ],
+      "adaptations": {
+        "easier": "Faça com apoio leve na parede e amplitude confortável.",
+        "harder": "Faça unilateralmente somente se tiver equilíbrio e controle."
+      },
+      "safety": [
+        "Não utilize superfícies elevadas instáveis.",
+        "Evite movimentos bruscos."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "bottle-curl",
+      "name": "Rosca de bíceps com garrafas",
+      "category": "bracos",
+      "muscleGroups": [
+        "biceps",
+        "antebracos"
+      ],
+      "difficulty": "beginner",
+      "description": "Flexão dos cotovelos com recipientes leves e bem fechados.",
+      "execution": [
+        "Segure uma garrafa leve em cada mão.",
+        "Mantenha os cotovelos próximos ao tronco.",
+        "Flexione os cotovelos sem balançar o corpo.",
+        "Desça lentamente."
+      ],
+      "equipment": [
+        {
+          "name": "Garrafas PET pequenas",
+          "purpose": "Podem servir como resistência leve.",
+          "safety": "Use garrafas intactas, bem fechadas e com peso igual; comece com pouca água."
+        }
+      ],
+      "adaptations": {
+        "easier": "Use garrafas menores ou faça sem carga, praticando o movimento.",
+        "harder": "Aumente a água gradualmente, sem ultrapassar uma carga que consiga controlar."
+      },
+      "safety": [
+        "Confira tampas e integridade das garrafas.",
+        "Não balance o tronco."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "side-plank",
+      "name": "Prancha lateral",
+      "category": "abdomen",
+      "muscleGroups": [
+        "core",
+        "obliquos"
+      ],
+      "difficulty": "intermediate",
+      "description": "Exercício isométrico de estabilidade lateral do tronco.",
+      "execution": [
+        "Deite de lado e apoie o antebraço abaixo do ombro.",
+        "Flexione os joelhos ou estenda as pernas conforme seu nível.",
+        "Eleve o quadril mantendo o tronco alinhado.",
+        "Mantenha a posição e troque de lado."
+      ],
+      "equipment": [
+        {
+          "name": "Tapete antiderrapante",
+          "purpose": "Oferece conforto ao antebraço.",
+          "safety": "Verifique a estabilidade do tapete."
+        }
+      ],
+      "adaptations": {
+        "easier": "Mantenha os joelhos apoiados no chão.",
+        "harder": "Estenda as pernas e aumente o tempo gradualmente."
+      },
+      "safety": [
+        "Não deixe o ombro colapsar.",
+        "Interrompa se houver dor no ombro ou lombar."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "crunch",
+      "name": "Abdominal curto",
+      "category": "abdomen",
+      "muscleGroups": [
+        "abdomen"
+      ],
+      "difficulty": "beginner",
+      "description": "Flexão curta do tronco para trabalhar a região abdominal.",
+      "execution": [
+        "Deite de costas com os joelhos flexionados.",
+        "Apoie as mãos levemente ao lado da cabeça ou sobre o peito.",
+        "Eleve um pouco as escápulas do chão.",
+        "Retorne lentamente."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça uma elevação menor ou mantenha os pés apoiados e amplitude reduzida.",
+        "harder": "Aumente gradualmente as repetições sem puxar o pescoço."
+      },
+      "safety": [
+        "Não puxe a cabeça com as mãos.",
+        "Evite movimentos bruscos."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "knee-raise",
+      "name": "Elevação alternada de joelhos",
+      "category": "abdomen",
+      "muscleGroups": [
+        "abdomen",
+        "core"
+      ],
+      "difficulty": "beginner",
+      "description": "Movimento controlado de elevação dos joelhos deitado.",
+      "execution": [
+        "Deite de costas com os joelhos flexionados.",
+        "Eleve um joelho em direção ao tronco.",
+        "Retorne com controle e alterne.",
+        "Mantenha a lombar confortável."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Faça elevações alternadas com amplitude menor.",
+        "harder": "Aumente gradualmente as repetições."
+      },
+      "safety": [
+        "Não force a lombar.",
+        "Evite embalar as pernas."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "side-leg-raise",
+      "name": "Elevação lateral de perna",
+      "category": "gluteos",
+      "muscleGroups": [
+        "gluteos",
+        "abdutores"
+      ],
+      "difficulty": "beginner",
+      "description": "Elevação da perna de lado para trabalhar a região lateral do quadril.",
+      "execution": [
+        "Deite de lado com as pernas estendidas.",
+        "Mantenha o quadril estável.",
+        "Eleve a perna de cima sem girar o tronco.",
+        "Desça lentamente e troque de lado."
+      ],
+      "equipment": [
+        {
+          "name": "Tapete",
+          "purpose": "Oferece conforto no chão.",
+          "safety": "Use superfície estável."
+        }
+      ],
+      "adaptations": {
+        "easier": "Reduza a amplitude do movimento.",
+        "harder": "Faça uma pausa breve no alto."
+      },
+      "safety": [
+        "Evite girar o quadril.",
+        "Não faça balanços."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    },
+    {
+      "id": "sumo-squat",
+      "name": "Agachamento sumô",
+      "category": "pernas",
+      "muscleGroups": [
+        "quadriceps",
+        "gluteos",
+        "adutores"
+      ],
+      "difficulty": "beginner",
+      "description": "Agachamento com base um pouco mais ampla e pontas dos pés levemente voltadas para fora.",
+      "execution": [
+        "Afaste os pés um pouco além da largura dos ombros.",
+        "Vire as pontas dos pés levemente para fora.",
+        "Flexione os joelhos e quadril de forma confortável.",
+        "Retorne mantendo os pés apoiados."
+      ],
+      "equipment": [],
+      "adaptations": {
+        "easier": "Reduza a amplitude e a largura da base se necessário.",
+        "harder": "Segure uma mochila leve junto ao tronco se tiver boa técnica."
+      },
+      "safety": [
+        "Não force a abertura dos pés.",
+        "Mantenha os joelhos acompanhando a direção dos pés."
+      ],
+      "media": {
+        "image": null,
+        "video": null
+      }
+    }
+  ]
+}

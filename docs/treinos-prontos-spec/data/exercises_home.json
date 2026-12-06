@@ -1,0 +1,164 @@
+[
+  {
+    "id": "bodyweight_squat",
+    "name": "Agachamento livre",
+    "category": "legs",
+    "primaryMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "incline_push_up",
+    "name": "Flexão inclinada",
+    "category": "chest",
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "stable_support"
+    ],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "glute_bridge",
+    "name": "Ponte de glúteos",
+    "category": "glutes",
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "bird_dog",
+    "name": "Bird dog",
+    "category": "core",
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "back",
+      "glutes"
+    ],
+    "equipment": [
+      "mat_optional"
+    ],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "reverse_lunge",
+    "name": "Afundo",
+    "category": "legs",
+    "primaryMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "band_row",
+    "name": "Remada com elástico",
+    "category": "back",
+    "primaryMuscles": [
+      "latissimus_dorsi"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_deltoids"
+    ],
+    "equipment": [
+      "resistance_band"
+    ],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "calf_raise",
+    "name": "Elevação de panturrilha",
+    "category": "legs",
+    "primaryMuscles": [
+      "calves"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "plank",
+    "name": "Prancha",
+    "category": "core",
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "dead_bug",
+    "name": "Dead bug",
+    "category": "core",
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  },
+  {
+    "id": "dumbbell_row",
+    "name": "Remada com halteres",
+    "category": "back",
+    "primaryMuscles": [
+      "latissimus_dorsi"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_deltoids"
+    ],
+    "equipment": [
+      "dumbbells"
+    ],
+    "demo3d": {
+      "availability": "unavailable"
+    }
+  }
+]

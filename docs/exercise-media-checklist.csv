@@ -1,0 +1,99 @@
+exerciseId,aba,nome,buscar_no_fornecedor,pagina_encontrada,observacao,programas_que_usam,status
+cal-plank,casa,Prancha abdominal,Front Plank,,,4,falta
+cal-alternating-lunge,casa,Afundo alternado,Bodyweight Reverse Lunge (alternating),,"O exercício é afundo PARA TRÁS (passo atrás), alternando as pernas.",3,falta
+cal-bicycle-crunch,casa,Abdominal bicicleta,Bicycle Crunch,https://gymvisual.com/animated-gifs/15580-bicycle-crunch-male.html,"Achei em GIF; procure em vídeo. Não use a versão com elástico.",2,falta
+cal-glute-bridge,casa,Elevação de quadril,Glute Bridge (body weight),,"Versão só com o peso do corpo (sem barra, elástico ou peso).",2,falta
+cal-pushup,casa,Flexão tradicional,Push-up,https://gymvisual.com/videos/936-push-up.html,,2,falta
+cal-squat-basic,casa,Agachamento livre,Bodyweight Squat,,,2,falta
+cal-wall-pushup,casa,Flexão na parede,Push-up (wall),https://gymvisual.com/animated-gifs/5602-push-up-wall-female.html,"Achei a versão em GIF; procure a mesma em vídeo.",2,falta
+cal-bottle-curl,casa,Rosca de bíceps com garrafas,Dumbbell Biceps Curl (standing),,Não há versão com garrafas: a rosca com halteres em pé mostra o mesmo movimento.,1,falta
+cal-calf-raise,casa,Elevação de panturrilha,Bodyweight Standing Calf Raise,,,1,falta
+cal-crunch,casa,Abdominal curto,Crunch (floor),,"Abdominal curto no chão, joelhos flexionados.",1,falta
+cal-diamond-pushup,casa,Flexão com mãos próximas,Diamond Push-up,https://gymvisual.com/animated-gifs/1776-diamond-push-up.html,"Achei a versão em GIF; procure a mesma em vídeo. Não use a versão de joelhos nem na parede.",1,falta
+cal-jumping-jack,casa,Polichinelo,Jumping Jack,,,1,falta
+cal-knee-raise,casa,Elevação alternada de joelhos,Lying Alternate Knee Raise,https://gymvisual.com/videos/19022-lying-knee-raise-male.html,"Mais próximo encontrado (sobe os dois joelhos). O ideal é a versão alternada, deitado de costas.",1,falta
+cal-pause-squat,casa,Agachamento com pausa,Bodyweight Squat,,Não precisa comprar: use o mesmo arquivo do Agachamento livre (cal-squat-basic).,1,falta
+cal-side-leg-raise,casa,Elevação lateral de perna,Side Lying Leg Raise,https://gymvisual.com/videos/25875-side-lying-leg-raise.html,,1,falta
+cal-side-plank,casa,Prancha lateral,Side Plank,,,1,falta
+cal-sumo-squat,casa,Agachamento sumô,Bodyweight Sumo Squat,,,1,falta
+cal-superman,casa,Superman,Superman,,,1,falta
+incline_db_press,academia,Supino inclinado com halteres,Dumbbell Incline Bench Press,,,10,falta
+seated_cable_row,academia,Remada baixa,Cable Seated Row,,,10,falta
+barbell_back_squat,academia,Agachamento com barra,Barbell Full Squat,,,8,falta
+bench_press,academia,Supino reto com barra,Barbell Bench Press,,,8,falta
+leg_press,academia,Leg press 45°,Sled 45° Leg Press,,,8,falta
+barbell_row,academia,Remada curvada com barra,Barbell Bent Over Row,,,7,falta
+db_shoulder_press,academia,Desenvolvimento com halteres,Dumbbell Seated Shoulder Press,,,7,falta
+lat_pulldown,academia,Puxada frontal,Cable Lat Pulldown,,,7,falta
+leg_curl,academia,Mesa flexora,Lever Lying Leg Curl,,,7,falta
+face_pull,academia,Face pull,Cable Face Pull,,,6,falta
+romanian_deadlift,academia,Levantamento terra romeno com barra,Barbell Romanian Deadlift,,,6,falta
+triceps_pushdown,academia,Tríceps na polia,Cable Triceps Pushdown,,,6,falta
+calf_raise_machine,academia,Panturrilha em pé na máquina,Lever Standing Calf Raise,,,5,falta
+dumbbell_row,academia,Remada com halteres,Dumbbell One Arm Row,,,5,falta
+farmer_carry,academia,Caminhada do fazendeiro,Farmer's Walk,,,5,falta
+lateral_raise_cable,academia,Elevação lateral na polia,Cable Lateral Raise,,,5,falta
+overhead_press,academia,Desenvolvimento com barra,Barbell Standing Overhead Press,,,5,falta
+plank,academia,Prancha,Front Plank,,,5,falta
+barbell_curl,academia,Rosca direta com barra,Barbell Curl,,,4,falta
+dead_bug,academia,Dead bug,Dead Bug,,,4,falta
+goblet_squat,academia,Agachamento goblet com halter,Dumbbell Goblet Squat,,,4,falta
+pull_up,academia,Barra fixa,Pull-up,,,4,falta
+push_up,academia,Flexão de braço,Push-up,,,4,falta
+bulgarian_split_squat,academia,Agachamento búlgaro,Bulgarian Split Squat,,,3,falta
+hanging_knee_raise,academia,Elevação de joelhos na barra,Hanging Knee Raise,,,3,falta
+leg_extension,academia,Cadeira extensora,Lever Leg Extension,,,3,falta
+pec_deck,academia,Crucifixo na máquina,Lever Pec Deck Fly,,,3,falta
+rowing_machine,academia,Remo ergométrico,Rowing Machine,,,3,falta
+treadmill_intervals,academia,Intervalado na esteira,Treadmill Run,,,3,falta
+bike_steady,academia,Bicicleta ergométrica contínua,Stationary Bike,,,2,falta
+db_bench_press,academia,Supino com halteres no banco,Dumbbell Bench Press,,,2,falta
+db_curl,academia,Rosca com halteres,Dumbbell Biceps Curl,,,2,falta
+db_overhead_triceps,academia,Tríceps francês com halter,Dumbbell Overhead Triceps Extension,,,2,falta
+db_romanian_deadlift,academia,Levantamento terra romeno com halteres,Dumbbell Romanian Deadlift,,,2,falta
+deadlift,academia,Levantamento terra,Barbell Deadlift,,,2,falta
+hammer_curl,academia,Rosca martelo,Dumbbell Hammer Curl,,,2,falta
+hip_thrust,academia,Elevação pélvica com barra,Barbell Hip Thrust,,,2,falta
+kettlebell_swing,academia,Swing com kettlebell,Kettlebell Swing,,,2,falta
+rear_delt_fly,academia,Crucifixo invertido na máquina,Lever Seated Reverse Fly,,,2,falta
+bird_dog,academia,Bird dog,Bird Dog,,,1,falta
+burpee,academia,Burpee,Burpee,,,1,falta
+db_floor_press,academia,Supino no chão com halteres,Dumbbell Floor Press,,,1,falta
+db_lateral_raise,academia,Elevação lateral com halteres,Dumbbell Lateral Raise,,,1,falta
+db_lunge,academia,Afundo com halteres,Dumbbell Lunge,,,1,falta
+mountain_climber,academia,Escalador,Mountain Climber,,,1,falta
+side_plank,academia,Prancha lateral,Side Plank,,,1,falta
+ankle_kickback,academia,Coice de glúteo com caneleira,Ankle Weight Glute Kickback (Quadruped),,,0,falta
+ankle_side_raise,academia,Abdução de quadril com caneleira,Side Lying Hip Abduction (Ankle Weight),,,0,falta
+band_curl,academia,Rosca com elástico,Resistance Band Biceps Curl,,,0,falta
+band_lat_pulldown,academia,Puxada com elástico acima da cabeça,Resistance Band Lat Pulldown (Overhead),,,0,falta
+band_lateral_raise,academia,Elevação lateral com elástico,Resistance Band Lateral Raise,,,0,falta
+band_overhead_press,academia,Desenvolvimento com elástico,Resistance Band Overhead Press,,,0,falta
+band_pull_apart,academia,Abertura com elástico,Resistance Band Pull Apart,,,0,falta
+band_row,academia,Remada com elástico,Resistance Band Seated Row,,,0,falta
+band_triceps_extension,academia,Tríceps com elástico,Resistance Band Triceps Extension,,,0,falta
+bench_dip,academia,Tríceps no banco,Bench Dip,,,0,falta
+bodyweight_squat,academia,Agachamento livre,Bodyweight Squat,,,0,falta
+calf_raise,academia,Elevação de panturrilha,Bodyweight Standing Calf Raise,,,0,falta
+cat_cow,academia,Gato-camelo,Cat Cow Stretch,,,0,falta
+child_pose,academia,Postura da criança,Child's Pose,,,0,falta
+crunch,academia,Abdominal curto,Crunch,,,0,falta
+glute_bridge,academia,Ponte de glúteos,Glute Bridge,,,0,falta
+hamstring_stretch,academia,Alongamento de posteriores,Seated Hamstring Stretch,,,0,falta
+high_knees,academia,Corrida estacionária,High Knees Run in Place,,,0,falta
+hip_flexor_stretch,academia,Alongamento de flexores do quadril,Kneeling Hip Flexor Stretch,,,0,falta
+incline_push_up,academia,Flexão inclinada,Incline Push-up,,,0,falta
+jumping_jack,academia,Polichinelo,Jumping Jack,,,0,falta
+knee_push_up,academia,Flexão com joelhos apoiados,Knee Push-up,,,0,falta
+negative_pull_up,academia,Barra fixa negativa,Negative Pull-up,,,0,falta
+pike_push_up,academia,Flexão pike,Pike Push-up,,,0,falta
+reverse_lunge,academia,Afundo,Bodyweight Reverse Lunge,,,0,falta
+single_leg_glute_bridge,academia,Ponte de glúteos unilateral,Single Leg Glute Bridge,,,0,falta
+split_squat,academia,Afundo estático,Bodyweight Split Squat,,,0,falta
+step_jack,academia,Polichinelo sem salto,Step Jack (Low Impact Jumping Jack),,,0,falta
+step_up,academia,Subida no banco,Bodyweight Step Up,,,0,falta
+sumo_squat,academia,Agachamento sumô,Bodyweight Sumo Squat,,,0,falta
+superman,academia,Superman,Superman,,,0,falta
+thoracic_rotation,academia,Rotação torácica,Quadruped Thoracic Rotation,,,0,falta
+wall_sit,academia,Cadeirinha na parede,Wall Sit,,,0,falta
+worlds_greatest_stretch,academia,Alongamento do maior do mundo,World's Greatest Stretch,,,0,falta

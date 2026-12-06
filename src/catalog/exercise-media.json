@@ -1,0 +1,1335 @@
+{
+  "ankle_kickback": {
+    "kind": "video",
+    "src": "/exercise-media/ankle_kickback.mp4",
+    "poster": "/exercise-media/ankle_kickback.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/ankle_kickback.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6516178/",
+      "note": "Na foto ela faz sem caneleira; com a caneleira, o movimento é o mesmo.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#ankle_kickback",
+    "reviewStatus": "draft"
+  },
+  "ankle_side_raise": {
+    "kind": "video",
+    "src": "/exercise-media/ankle_side_raise.mp4",
+    "poster": "/exercise-media/ankle_side_raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#ankle_side_raise",
+    "reviewStatus": "draft"
+  },
+  "band_curl": {
+    "kind": "video",
+    "src": "/exercise-media/band_curl.mp4",
+    "poster": "/exercise-media/band_curl.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_curl",
+    "reviewStatus": "draft"
+  },
+  "band_lat_pulldown": {
+    "kind": "video",
+    "src": "/exercise-media/band_lat_pulldown.mp4",
+    "poster": "/exercise-media/band_lat_pulldown.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_lat_pulldown",
+    "reviewStatus": "draft"
+  },
+  "band_lateral_raise": {
+    "kind": "video",
+    "src": "/exercise-media/band_lateral_raise.mp4",
+    "poster": "/exercise-media/band_lateral_raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_lateral_raise",
+    "reviewStatus": "draft"
+  },
+  "band_overhead_press": {
+    "kind": "video",
+    "src": "/exercise-media/band_overhead_press.mp4",
+    "poster": "/exercise-media/band_overhead_press.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_overhead_press",
+    "reviewStatus": "draft"
+  },
+  "band_pull_apart": {
+    "kind": "video",
+    "src": "/exercise-media/band_pull_apart.mp4",
+    "poster": "/exercise-media/band_pull_apart.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_pull_apart",
+    "reviewStatus": "draft"
+  },
+  "band_row": {
+    "kind": "video",
+    "src": "/exercise-media/band_row.mp4",
+    "poster": "/exercise-media/band_row.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_row",
+    "reviewStatus": "draft"
+  },
+  "band_triceps_extension": {
+    "kind": "video",
+    "src": "/exercise-media/band_triceps_extension.mp4",
+    "poster": "/exercise-media/band_triceps_extension.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#band_triceps_extension",
+    "reviewStatus": "draft"
+  },
+  "barbell_back_squat": {
+    "kind": "video",
+    "src": "/exercise-media/barbell_back_squat.mp4",
+    "poster": "/exercise-media/barbell_back_squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/barbell_back_squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327530/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#barbell_back_squat",
+    "reviewStatus": "draft"
+  },
+  "barbell_curl": {
+    "kind": "video",
+    "src": "/exercise-media/barbell_curl.mp4",
+    "poster": "/exercise-media/barbell_curl.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/barbell_curl.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4162457/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#barbell_curl",
+    "reviewStatus": "draft"
+  },
+  "barbell_row": {
+    "kind": "video",
+    "src": "/exercise-media/barbell_row.mp4",
+    "poster": "/exercise-media/barbell_row.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/barbell_row.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327531/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#barbell_row",
+    "reviewStatus": "draft"
+  },
+  "bench_dip": {
+    "kind": "video",
+    "src": "/exercise-media/bench_dip.mp4",
+    "poster": "/exercise-media/bench_dip.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bench_dip",
+    "reviewStatus": "draft"
+  },
+  "bench_press": {
+    "kind": "video",
+    "src": "/exercise-media/bench_press.mp4",
+    "poster": "/exercise-media/bench_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/bench_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623668/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bench_press",
+    "reviewStatus": "draft"
+  },
+  "bike_steady": {
+    "kind": "video",
+    "src": "/exercise-media/bike_steady.mp4",
+    "poster": "/exercise-media/bike_steady.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/bike_steady.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/775025/",
+      "aspect": 1.3353
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bike_steady",
+    "reviewStatus": "draft"
+  },
+  "bird_dog": {
+    "kind": "video",
+    "src": "/exercise-media/bird_dog.mp4",
+    "poster": "/exercise-media/bird_dog.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bird_dog",
+    "reviewStatus": "draft"
+  },
+  "bodyweight_squat": {
+    "kind": "video",
+    "src": "/exercise-media/bodyweight_squat.mp4",
+    "poster": "/exercise-media/bodyweight_squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/bodyweight_squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173430/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bodyweight_squat",
+    "reviewStatus": "draft"
+  },
+  "bulgarian_split_squat": {
+    "kind": "video",
+    "src": "/exercise-media/bulgarian_split_squat.mp4",
+    "poster": "/exercise-media/bulgarian_split_squat.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bulgarian_split_squat",
+    "reviewStatus": "draft"
+  },
+  "burpee": {
+    "kind": "video",
+    "src": "/exercise-media/burpee.mp4",
+    "poster": "/exercise-media/burpee.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#burpee",
+    "reviewStatus": "draft"
+  },
+  "cal-alternating-lunge": {
+    "kind": "video",
+    "src": "/exercise-media/cal-alternating-lunge.mp4",
+    "poster": "/exercise-media/cal-alternating-lunge.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-alternating-lunge.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8846362/",
+      "note": "Na foto ela segura halteres; aqui o afundo é só com o peso do corpo, com o passo para trás.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#reverse_lunge",
+    "reviewStatus": "draft"
+  },
+  "cal-bicycle-crunch": {
+    "kind": "video",
+    "src": "/exercise-media/cal-bicycle-crunch.mp4",
+    "poster": "/exercise-media/cal-bicycle-crunch.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-bicycle-crunch.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/416778/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-bicycle-crunch",
+    "reviewStatus": "draft"
+  },
+  "cal-bottle-curl": {
+    "kind": "video",
+    "src": "/exercise-media/cal-bottle-curl.mp4",
+    "poster": "/exercise-media/cal-bottle-curl.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-bottle-curl.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623710/",
+      "note": "Na foto ela usa halter; em casa, segure uma garrafa de água ou de amaciante cheia em cada mão.",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-bottle-curl",
+    "reviewStatus": "draft"
+  },
+  "cal-calf-raise": {
+    "kind": "video",
+    "src": "/exercise-media/cal-calf-raise.mp4",
+    "poster": "/exercise-media/cal-calf-raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-calf-raise",
+    "reviewStatus": "draft"
+  },
+  "cal-crunch": {
+    "kind": "video",
+    "src": "/exercise-media/cal-crunch.mp4",
+    "poster": "/exercise-media/cal-crunch.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-crunch",
+    "reviewStatus": "draft"
+  },
+  "cal-diamond-pushup": {
+    "kind": "video",
+    "src": "/exercise-media/cal-diamond-pushup.mp4",
+    "poster": "/exercise-media/cal-diamond-pushup.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-diamond-pushup",
+    "reviewStatus": "draft"
+  },
+  "cal-glute-bridge": {
+    "kind": "video",
+    "src": "/exercise-media/cal-glute-bridge.mp4",
+    "poster": "/exercise-media/cal-glute-bridge.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-glute-bridge.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4534632/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#glute_bridge",
+    "reviewStatus": "draft"
+  },
+  "cal-jumping-jack": {
+    "kind": "video",
+    "src": "/exercise-media/cal-jumping-jack.mp4",
+    "poster": "/exercise-media/cal-jumping-jack.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-jumping-jack.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/7298417/",
+      "aspect": 0.5632
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#jumping_jack",
+    "reviewStatus": "draft"
+  },
+  "cal-knee-raise": {
+    "kind": "video",
+    "src": "/exercise-media/cal-knee-raise.mp4",
+    "poster": "/exercise-media/cal-knee-raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-knee-raise",
+    "reviewStatus": "draft"
+  },
+  "cal-pause-squat": {
+    "kind": "video",
+    "src": "/exercise-media/cal-pause-squat.mp4",
+    "poster": "/exercise-media/cal-pause-squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-pause-squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8846586/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-pause-squat",
+    "reviewStatus": "draft"
+  },
+  "cal-plank": {
+    "kind": "video",
+    "src": "/exercise-media/cal-plank.mp4",
+    "poster": "/exercise-media/cal-plank.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-plank.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6303467/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#plank",
+    "reviewStatus": "draft"
+  },
+  "cal-pushup": {
+    "kind": "video",
+    "src": "/exercise-media/cal-pushup.mp4",
+    "poster": "/exercise-media/cal-pushup.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-pushup.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173423/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#push_up",
+    "reviewStatus": "draft"
+  },
+  "cal-side-leg-raise": {
+    "kind": "video",
+    "src": "/exercise-media/cal-side-leg-raise.mp4",
+    "poster": "/exercise-media/cal-side-leg-raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-side-leg-raise",
+    "reviewStatus": "draft"
+  },
+  "cal-side-plank": {
+    "kind": "video",
+    "src": "/exercise-media/cal-side-plank.mp4",
+    "poster": "/exercise-media/cal-side-plank.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-side-plank.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6303452/",
+      "note": "Se ficar difícil, apoie o antebraço no chão em vez da mão.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#side_plank",
+    "reviewStatus": "draft"
+  },
+  "cal-squat-basic": {
+    "kind": "video",
+    "src": "/exercise-media/cal-squat-basic.mp4",
+    "poster": "/exercise-media/cal-squat-basic.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-squat-basic.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173430/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#bodyweight_squat",
+    "reviewStatus": "draft"
+  },
+  "cal-sumo-squat": {
+    "kind": "video",
+    "src": "/exercise-media/cal-sumo-squat.mp4",
+    "poster": "/exercise-media/cal-sumo-squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/cal-sumo-squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173441/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#sumo_squat",
+    "reviewStatus": "draft"
+  },
+  "cal-superman": {
+    "kind": "video",
+    "src": "/exercise-media/cal-superman.mp4",
+    "poster": "/exercise-media/cal-superman.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-superman",
+    "reviewStatus": "draft"
+  },
+  "cal-wall-pushup": {
+    "kind": "video",
+    "src": "/exercise-media/cal-wall-pushup.mp4",
+    "poster": "/exercise-media/cal-wall-pushup.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-wall-pushup",
+    "reviewStatus": "draft"
+  },
+  "calf_raise": {
+    "kind": "video",
+    "src": "/exercise-media/calf_raise.mp4",
+    "poster": "/exercise-media/calf_raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-calf-raise",
+    "reviewStatus": "draft"
+  },
+  "calf_raise_machine": {
+    "kind": "video",
+    "src": "/exercise-media/calf_raise_machine.mp4",
+    "poster": "/exercise-media/calf_raise_machine.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#calf_raise_machine",
+    "reviewStatus": "draft"
+  },
+  "cat_cow": {
+    "kind": "video",
+    "src": "/exercise-media/cat_cow.mp4",
+    "poster": "/exercise-media/cat_cow.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cat_cow",
+    "reviewStatus": "draft"
+  },
+  "child_pose": {
+    "kind": "video",
+    "src": "/exercise-media/child_pose.mp4",
+    "poster": "/exercise-media/child_pose.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#child_pose",
+    "reviewStatus": "draft"
+  },
+  "crunch": {
+    "kind": "video",
+    "src": "/exercise-media/crunch.mp4",
+    "poster": "/exercise-media/crunch.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-crunch",
+    "reviewStatus": "draft"
+  },
+  "db_bench_press": {
+    "kind": "video",
+    "src": "/exercise-media/db_bench_press.mp4",
+    "poster": "/exercise-media/db_bench_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/db_bench_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/7289233/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_bench_press",
+    "reviewStatus": "draft"
+  },
+  "db_curl": {
+    "kind": "video",
+    "src": "/exercise-media/db_curl.mp4",
+    "poster": "/exercise-media/db_curl.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/db_curl.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623663/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_curl",
+    "reviewStatus": "draft"
+  },
+  "db_floor_press": {
+    "kind": "video",
+    "src": "/exercise-media/db_floor_press.mp4",
+    "poster": "/exercise-media/db_floor_press.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_floor_press",
+    "reviewStatus": "draft"
+  },
+  "db_lateral_raise": {
+    "kind": "video",
+    "src": "/exercise-media/db_lateral_raise.mp4",
+    "poster": "/exercise-media/db_lateral_raise.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/db_lateral_raise.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327460/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_lateral_raise",
+    "reviewStatus": "draft"
+  },
+  "db_lunge": {
+    "kind": "video",
+    "src": "/exercise-media/db_lunge.mp4",
+    "poster": "/exercise-media/db_lunge.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/db_lunge.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4587359/",
+      "note": "Na foto ela segura os halteres junto ao peito; também vale segurá-los ao lado do corpo.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_lunge",
+    "reviewStatus": "draft"
+  },
+  "db_overhead_triceps": {
+    "kind": "video",
+    "src": "/exercise-media/db_overhead_triceps.mp4",
+    "poster": "/exercise-media/db_overhead_triceps.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_overhead_triceps",
+    "reviewStatus": "draft"
+  },
+  "db_romanian_deadlift": {
+    "kind": "video",
+    "src": "/exercise-media/db_romanian_deadlift.mp4",
+    "poster": "/exercise-media/db_romanian_deadlift.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_romanian_deadlift",
+    "reviewStatus": "draft"
+  },
+  "db_shoulder_press": {
+    "kind": "video",
+    "src": "/exercise-media/db_shoulder_press.mp4",
+    "poster": "/exercise-media/db_shoulder_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/db_shoulder_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4164758/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#db_shoulder_press",
+    "reviewStatus": "draft"
+  },
+  "dead_bug": {
+    "kind": "video",
+    "src": "/exercise-media/dead_bug.mp4",
+    "poster": "/exercise-media/dead_bug.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#dead_bug",
+    "reviewStatus": "draft"
+  },
+  "deadlift": {
+    "kind": "video",
+    "src": "/exercise-media/deadlift.mp4",
+    "poster": "/exercise-media/deadlift.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/deadlift.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623740/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#deadlift",
+    "reviewStatus": "draft"
+  },
+  "dumbbell_row": {
+    "kind": "video",
+    "src": "/exercise-media/dumbbell_row.mp4",
+    "poster": "/exercise-media/dumbbell_row.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/dumbbell_row.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327487/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#dumbbell_row",
+    "reviewStatus": "draft"
+  },
+  "face_pull": {
+    "kind": "video",
+    "src": "/exercise-media/face_pull.mp4",
+    "poster": "/exercise-media/face_pull.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#face_pull",
+    "reviewStatus": "draft"
+  },
+  "farmer_carry": {
+    "kind": "video",
+    "src": "/exercise-media/farmer_carry.mp4",
+    "poster": "/exercise-media/farmer_carry.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/farmer_carry.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623660/",
+      "note": "Na foto ele está parado; no exercício, caminhe com os halteres ao lado do corpo e os ombros para trás.",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#farmer_carry",
+    "reviewStatus": "draft"
+  },
+  "glute_bridge": {
+    "kind": "video",
+    "src": "/exercise-media/glute_bridge.mp4",
+    "poster": "/exercise-media/glute_bridge.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/glute_bridge.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4534632/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#glute_bridge",
+    "reviewStatus": "draft"
+  },
+  "goblet_squat": {
+    "kind": "video",
+    "src": "/exercise-media/goblet_squat.mp4",
+    "poster": "/exercise-media/goblet_squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/goblet_squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4587367/",
+      "note": "Na foto ela segura dois halteres; no goblet, segure um halter só, em pé, junto ao peito.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#goblet_squat",
+    "reviewStatus": "draft"
+  },
+  "hammer_curl": {
+    "kind": "video",
+    "src": "/exercise-media/hammer_curl.mp4",
+    "poster": "/exercise-media/hammer_curl.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/hammer_curl.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327463/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#hammer_curl",
+    "reviewStatus": "draft"
+  },
+  "hamstring_stretch": {
+    "kind": "video",
+    "src": "/exercise-media/hamstring_stretch.mp4",
+    "poster": "/exercise-media/hamstring_stretch.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#hamstring_stretch",
+    "reviewStatus": "draft"
+  },
+  "hanging_knee_raise": {
+    "kind": "video",
+    "src": "/exercise-media/hanging_knee_raise.mp4",
+    "poster": "/exercise-media/hanging_knee_raise.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#hanging_knee_raise",
+    "reviewStatus": "draft"
+  },
+  "high_knees": {
+    "kind": "video",
+    "src": "/exercise-media/high_knees.mp4",
+    "poster": "/exercise-media/high_knees.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#high_knees",
+    "reviewStatus": "draft"
+  },
+  "hip_flexor_stretch": {
+    "kind": "video",
+    "src": "/exercise-media/hip_flexor_stretch.mp4",
+    "poster": "/exercise-media/hip_flexor_stretch.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#hip_flexor_stretch",
+    "reviewStatus": "draft"
+  },
+  "hip_thrust": {
+    "kind": "video",
+    "src": "/exercise-media/hip_thrust.mp4",
+    "poster": "/exercise-media/hip_thrust.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#hip_thrust",
+    "reviewStatus": "draft"
+  },
+  "incline_db_press": {
+    "kind": "video",
+    "src": "/exercise-media/incline_db_press.mp4",
+    "poster": "/exercise-media/incline_db_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/incline_db_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/7289236/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#incline_db_press",
+    "reviewStatus": "draft"
+  },
+  "incline_push_up": {
+    "kind": "video",
+    "src": "/exercise-media/incline_push_up.mp4",
+    "poster": "/exercise-media/incline_push_up.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#incline_push_up",
+    "reviewStatus": "draft"
+  },
+  "jumping_jack": {
+    "kind": "video",
+    "src": "/exercise-media/jumping_jack.mp4",
+    "poster": "/exercise-media/jumping_jack.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/jumping_jack.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/7298417/",
+      "aspect": 0.5632
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#jumping_jack",
+    "reviewStatus": "draft"
+  },
+  "kettlebell_swing": {
+    "kind": "video",
+    "src": "/exercise-media/kettlebell_swing.mp4",
+    "poster": "/exercise-media/kettlebell_swing.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#kettlebell_swing",
+    "reviewStatus": "draft"
+  },
+  "knee_push_up": {
+    "kind": "video",
+    "src": "/exercise-media/knee_push_up.mp4",
+    "poster": "/exercise-media/knee_push_up.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#knee_push_up",
+    "reviewStatus": "draft"
+  },
+  "lat_pulldown": {
+    "kind": "video",
+    "src": "/exercise-media/lat_pulldown.mp4",
+    "poster": "/exercise-media/lat_pulldown.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/lat_pulldown.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/30165244/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#lat_pulldown",
+    "reviewStatus": "draft"
+  },
+  "lateral_raise_cable": {
+    "kind": "video",
+    "src": "/exercise-media/lateral_raise_cable.mp4",
+    "poster": "/exercise-media/lateral_raise_cable.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#lateral_raise_cable",
+    "reviewStatus": "draft"
+  },
+  "leg_curl": {
+    "kind": "video",
+    "src": "/exercise-media/leg_curl.mp4",
+    "poster": "/exercise-media/leg_curl.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#leg_curl",
+    "reviewStatus": "draft"
+  },
+  "leg_extension": {
+    "kind": "video",
+    "src": "/exercise-media/leg_extension.mp4",
+    "poster": "/exercise-media/leg_extension.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/leg_extension.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/19254709/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#leg_extension",
+    "reviewStatus": "draft"
+  },
+  "leg_press": {
+    "kind": "video",
+    "src": "/exercise-media/leg_press.mp4",
+    "poster": "/exercise-media/leg_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/leg_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/28076/",
+      "aspect": 1.505
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#leg_press",
+    "reviewStatus": "draft"
+  },
+  "mountain_climber": {
+    "kind": "video",
+    "src": "/exercise-media/mountain_climber.mp4",
+    "poster": "/exercise-media/mountain_climber.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/mountain_climber.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6516165/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#mountain_climber",
+    "reviewStatus": "draft"
+  },
+  "negative_pull_up": {
+    "kind": "video",
+    "src": "/exercise-media/negative_pull_up.mp4",
+    "poster": "/exercise-media/negative_pull_up.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#negative_pull_up",
+    "reviewStatus": "draft"
+  },
+  "overhead_press": {
+    "kind": "video",
+    "src": "/exercise-media/overhead_press.mp4",
+    "poster": "/exercise-media/overhead_press.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/overhead_press.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623664/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#overhead_press",
+    "reviewStatus": "draft"
+  },
+  "pec_deck": {
+    "kind": "video",
+    "src": "/exercise-media/pec_deck.mp4",
+    "poster": "/exercise-media/pec_deck.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/pec_deck.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/3838937/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#pec_deck",
+    "reviewStatus": "draft"
+  },
+  "pike_push_up": {
+    "kind": "video",
+    "src": "/exercise-media/pike_push_up.mp4",
+    "poster": "/exercise-media/pike_push_up.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#pike_push_up",
+    "reviewStatus": "draft"
+  },
+  "plank": {
+    "kind": "video",
+    "src": "/exercise-media/plank.mp4",
+    "poster": "/exercise-media/plank.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/plank.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6303467/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#plank",
+    "reviewStatus": "draft"
+  },
+  "pull_up": {
+    "kind": "video",
+    "src": "/exercise-media/pull_up.mp4",
+    "poster": "/exercise-media/pull_up.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/pull_up.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623661/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#pull_up",
+    "reviewStatus": "draft"
+  },
+  "push_up": {
+    "kind": "video",
+    "src": "/exercise-media/push_up.mp4",
+    "poster": "/exercise-media/push_up.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/push_up.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173423/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#push_up",
+    "reviewStatus": "draft"
+  },
+  "rear_delt_fly": {
+    "kind": "video",
+    "src": "/exercise-media/rear_delt_fly.mp4",
+    "poster": "/exercise-media/rear_delt_fly.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/rear_delt_fly.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/5327508/",
+      "note": "Na foto ele usa halteres, sentado e inclinado à frente; na máquina, o movimento de abrir os braços é o mesmo.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#rear_delt_fly",
+    "reviewStatus": "draft"
+  },
+  "reverse_lunge": {
+    "kind": "video",
+    "src": "/exercise-media/reverse_lunge.mp4",
+    "poster": "/exercise-media/reverse_lunge.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/reverse_lunge.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8846362/",
+      "note": "Na foto ela segura halteres; aqui o afundo é só com o peso do corpo, com o passo para trás.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#reverse_lunge",
+    "reviewStatus": "draft"
+  },
+  "romanian_deadlift": {
+    "kind": "video",
+    "src": "/exercise-media/romanian_deadlift.mp4",
+    "poster": "/exercise-media/romanian_deadlift.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#romanian_deadlift",
+    "reviewStatus": "draft"
+  },
+  "rowing_machine": {
+    "kind": "video",
+    "src": "/exercise-media/rowing_machine.mp4",
+    "poster": "/exercise-media/rowing_machine.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/rowing_machine.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6551061/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#rowing_machine",
+    "reviewStatus": "draft"
+  },
+  "seated_cable_row": {
+    "kind": "video",
+    "src": "/exercise-media/seated_cable_row.mp4",
+    "poster": "/exercise-media/seated_cable_row.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/seated_cable_row.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/29526373/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#seated_cable_row",
+    "reviewStatus": "draft"
+  },
+  "side_plank": {
+    "kind": "video",
+    "src": "/exercise-media/side_plank.mp4",
+    "poster": "/exercise-media/side_plank.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/side_plank.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/6303452/",
+      "note": "Se ficar difícil, apoie o antebraço no chão em vez da mão.",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#side_plank",
+    "reviewStatus": "draft"
+  },
+  "single_leg_glute_bridge": {
+    "kind": "video",
+    "src": "/exercise-media/single_leg_glute_bridge.mp4",
+    "poster": "/exercise-media/single_leg_glute_bridge.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#single_leg_glute_bridge",
+    "reviewStatus": "draft"
+  },
+  "split_squat": {
+    "kind": "video",
+    "src": "/exercise-media/split_squat.mp4",
+    "poster": "/exercise-media/split_squat.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#split_squat",
+    "reviewStatus": "draft"
+  },
+  "step_jack": {
+    "kind": "video",
+    "src": "/exercise-media/step_jack.mp4",
+    "poster": "/exercise-media/step_jack.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#step_jack",
+    "reviewStatus": "draft"
+  },
+  "step_up": {
+    "kind": "video",
+    "src": "/exercise-media/step_up.mp4",
+    "poster": "/exercise-media/step_up.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/step_up.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/14623702/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#step_up",
+    "reviewStatus": "draft"
+  },
+  "sumo_squat": {
+    "kind": "video",
+    "src": "/exercise-media/sumo_squat.mp4",
+    "poster": "/exercise-media/sumo_squat.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/sumo_squat.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/8173441/",
+      "aspect": 1.5
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#sumo_squat",
+    "reviewStatus": "draft"
+  },
+  "superman": {
+    "kind": "video",
+    "src": "/exercise-media/superman.mp4",
+    "poster": "/exercise-media/superman.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#cal-superman",
+    "reviewStatus": "draft"
+  },
+  "thoracic_rotation": {
+    "kind": "video",
+    "src": "/exercise-media/thoracic_rotation.mp4",
+    "poster": "/exercise-media/thoracic_rotation.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#thoracic_rotation",
+    "reviewStatus": "draft"
+  },
+  "treadmill_intervals": {
+    "kind": "video",
+    "src": "/exercise-media/treadmill_intervals.mp4",
+    "poster": "/exercise-media/treadmill_intervals.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/treadmill_intervals.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/4944978/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#treadmill_intervals",
+    "reviewStatus": "draft"
+  },
+  "triceps_pushdown": {
+    "kind": "video",
+    "src": "/exercise-media/triceps_pushdown.mp4",
+    "poster": "/exercise-media/triceps_pushdown.jpg",
+    "aspect": 1,
+    "photo": {
+      "src": "/exercise-media/triceps_pushdown.webp",
+      "provider": "Pexels",
+      "license": "Licença Pexels",
+      "providerRef": "https://www.pexels.com/photo/29218854/",
+      "aspect": 0.6667
+    },
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#triceps_pushdown",
+    "reviewStatus": "draft"
+  },
+  "wall_sit": {
+    "kind": "video",
+    "src": "/exercise-media/wall_sit.mp4",
+    "poster": "/exercise-media/wall_sit.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#wall_sit",
+    "reviewStatus": "draft"
+  },
+  "worlds_greatest_stretch": {
+    "kind": "video",
+    "src": "/exercise-media/worlds_greatest_stretch.mp4",
+    "poster": "/exercise-media/worlds_greatest_stretch.jpg",
+    "aspect": 1,
+    "provider": "Meu Ritmo (animação própria)",
+    "license": "Própria — gerada por código",
+    "providerRef": "scripts/anim/exercises.js#worlds_greatest_stretch",
+    "reviewStatus": "draft"
+  }
+}
