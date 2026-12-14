@@ -3,7 +3,7 @@ import { Pause, Play } from 'lucide-react'
 import { useMediaQuery } from '@/hooks/useMediaQuery'
 import { cn } from '@/lib/cn'
 import type { ExerciseMedia } from '@/catalog/exerciseMedia'
-import { mediaUrl } from './ExerciseVideo'
+import { mediaUrl, primeInline, tryPlay } from './ExerciseVideo'
 
 interface Props {
   media: ExerciseMedia
@@ -25,9 +25,19 @@ export function ExerciseClip({ media, exerciseName, className }: Props) {
   useEffect(() => {
     const v = ref.current
     if (!v) return
-    if (playing) void v.play().catch(() => setPlaying(false))
+    primeInline(v)
+    if (playing) tryPlay(v, () => setPlaying(false))
     else v.pause()
   }, [playing, media.src])
+
+  const start = () => {
+    const v = ref.current
+    if (v) {
+      primeInline(v)
+      tryPlay(v, () => setPlaying(false))
+    }
+    setPlaying(true)
+  }
 
   if (failed) {
     return (
@@ -57,7 +67,7 @@ export function ExerciseClip({ media, exerciseName, className }: Props) {
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="auto"
           autoPlay={!reducedMotion}
           aria-label={`Execução de ${exerciseName}`}
           className="size-full object-contain"
@@ -70,9 +80,16 @@ export function ExerciseClip({ media, exerciseName, className }: Props) {
       ) : (
         media.poster && <img src={mediaUrl(media.poster)} alt={`Execução de ${exerciseName} (pausado)`} className="size-full object-contain" />
       )}
+      {media.kind === 'video' && !playing && (
+        <button type="button" onClick={start} aria-hidden="true" tabIndex={-1} className="absolute inset-0 grid place-items-center">
+          <span className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-bg/85 px-3 py-1.5 text-[13px] font-medium text-fg">
+            <Play className="size-4" /> Toque para ver
+          </span>
+        </button>
+      )}
       <button
         type="button"
-        onClick={() => setPlaying((p) => !p)}
+        onClick={() => (playing ? setPlaying(false) : start())}
         aria-label={label}
         title={label}
         className="absolute bottom-2 right-2 grid size-9 place-items-center rounded-full border border-line-strong bg-bg/80 text-fg backdrop-blur transition-colors hover:bg-card-hover"

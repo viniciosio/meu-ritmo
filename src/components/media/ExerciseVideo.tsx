@@ -15,6 +15,27 @@ export function mediaUrl(src: string): string {
 
 const SPEEDS = [0.5, 0.75, 1] as const
 
+/**
+ * iOS Safari only autoplays inline videos that are muted as an attribute (React sets just the property)
+ * and never preloads data before play(). Set both before asking it to play.
+ */
+export function primeInline(v: HTMLVideoElement) {
+  v.muted = true
+  v.defaultMuted = true
+  v.setAttribute('muted', '')
+  v.setAttribute('playsinline', '')
+}
+
+/** play() that reports a refusal instead of throwing (old browsers and jsdom return nothing). */
+export function tryPlay(v: HTMLVideoElement, onRefused: () => void) {
+  try {
+    const p = v.play() as Promise<void> | undefined
+    p?.catch(onRefused)
+  } catch {
+    onRefused()
+  }
+}
+
 interface Props {
   media?: ExerciseMedia
   exerciseName: string
@@ -39,10 +60,13 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
     v.playbackRate = speed
   }, [speed, status])
 
+  // Ask to play right away: iOS loads nothing until play(), so waiting for data would never end.
+  // If the browser refuses (Low Power Mode, autoplay off), the tap overlay below starts it.
   useEffect(() => {
     const v = ref.current
-    if (!v || status !== 'ready') return
-    if (playing) void v.play().catch(() => setPlaying(false))
+    if (!v || status === 'error') return
+    primeInline(v)
+    if (playing) tryPlay(v, () => setPlaying(false))
     else v.pause()
   }, [playing, status])
 
@@ -89,12 +113,21 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
   // vertical and square clips (our own animations are 1:1) keep the muscles beside them
   const side = aspect <= 1.2
   const ownAnimation = media.provider.startsWith('Meu Ritmo')
+  // Safari only honours play() made inside the tap itself, so start the video here, not only in the effect
+  const start = () => {
+    const v = ref.current
+    if (v) {
+      primeInline(v)
+      tryPlay(v, () => setPlaying(false))
+    }
+    setPlaying(true)
+  }
   const restart = () => {
     const v = ref.current
     if (!v) return
     v.currentTime = 0
     setPlaying(true)
-    void v.play().catch(() => setPlaying(false))
+    tryPlay(v, () => setPlaying(false))
   }
 
   return (
@@ -108,7 +141,7 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
             width: `min(100%, calc(${vertical ? 52 : 56}vh * ${aspect}))`,
           }}
         >
-          {status === 'loading' && (media.kind === 'video' || playing) && (
+          {status === 'loading' && playing && (
             <div className="absolute inset-0 grid place-items-center">
               <Spinner label="Carregando vídeo" />
             </div>
@@ -125,11 +158,13 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
               muted
               loop
               playsInline
-              preload="metadata"
+              preload="auto"
               autoPlay={!reducedMotion}
               aria-label={`Execução de ${exerciseName}`}
               className="size-full object-cover"
+              onLoadedMetadata={() => setStatus('ready')}
               onLoadedData={() => setStatus('ready')}
+              onPlaying={() => setStatus('ready')}
               onError={() => setStatus('error')}
               onPlay={() => setPlaying(true)}
               onPause={() => setPlaying(false)}
@@ -140,6 +175,18 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
             <button type="button" onClick={() => setPlaying(true)} className="absolute inset-0 grid place-items-center text-sm text-fg-2">
               {media.poster ? <img src={mediaUrl(media.poster)} alt="" className="absolute inset-0 size-full object-cover" /> : null}
               <span className="relative rounded-full bg-bg/80 px-3 py-1.5">Mostrar animação</span>
+            </button>
+          )}
+          {media.kind === 'video' && !playing && status !== 'error' && (
+            <button
+              type="button"
+              onClick={start}
+              className="absolute inset-0 grid place-items-center"
+              aria-label={`Ver o movimento de ${exerciseName}`}
+            >
+              <span className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-bg/85 px-4 py-2 text-sm font-medium text-fg">
+                <Play className="size-4" aria-hidden="true" /> Toque para ver o movimento
+              </span>
             </button>
           )}
         </div>
@@ -169,7 +216,7 @@ export function ExerciseVideo({ media, exerciseName, primary, secondary }: Props
           size="sm"
           disabled={status === 'error'}
           leftIcon={playing ? <Pause className="size-4" /> : <Play className="size-4" />}
-          onClick={() => setPlaying((p) => !p)}
+          onClick={() => (playing ? setPlaying(false) : media.kind === 'video' ? start() : setPlaying(true))}
         >
           {playing ? 'Pausar' : 'Reproduzir'}
         </Button>
