@@ -1,5 +1,6 @@
 # Publica o site no GitHub Pages a cada push na branch main.
 # Uma vez só: no GitHub, Settings > Pages > Source = "GitHub Actions".
+# Se existir a branch "teste-vidro", ela vira uma versão de teste em /teste/ (o site oficial não muda).
 name: Publicar site
 
 on:
@@ -21,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -31,11 +34,25 @@ jobs:
         run: |
           REPO="${{ github.event.repository.name }}"
           # repositório usuario.github.io fica na raiz; os outros ficam em /nome-do-repo/
-          if [[ "$REPO" == *.github.io ]]; then export VITE_BASE=/; else export VITE_BASE="/$REPO/"; fi
-          npm run build
+          if [[ "$REPO" == *.github.io ]]; then BASE=/; else BASE="/$REPO/"; fi
+          echo "BASE=$BASE" >> "$GITHUB_ENV"
+          VITE_BASE="$BASE" npm run build
           # o GitHub Pages não conhece as rotas do React: 404.html devolve o app em qualquer endereço
           cp dist/index.html dist/404.html
           touch dist/.nojekyll
+      - name: Versão de teste (branch teste-vidro)
+        run: |
+          if git ls-remote --exit-code --heads origin teste-vidro > /dev/null; then
+            git fetch --depth=1 origin teste-vidro
+            git worktree add ../teste FETCH_HEAD
+            cd ../teste
+            npm ci
+            # navegação em memória: o endereço fica em /teste/ e não precisa de rotas no servidor
+            VITE_BASE="${BASE}teste/" VITE_ROUTER=memory npm run build
+            cp -r dist "$GITHUB_WORKSPACE/dist/teste"
+          else
+            echo "Sem branch teste-vidro: só o site oficial."
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
