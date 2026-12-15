@@ -35,7 +35,7 @@ const PAGES = ['/', '/rotina', '/treinos', '/tarefas', '/progresso', '/metas', '
       await page.getByRole('button', { name: 'Mais' }).click()
       await page.getByRole('dialog', { name: 'Mais seções' }).waitFor()
       await page.screenshot({ path: `${SHOTS}/mobile_more.png` })
-      await page.getByRole('link', { name: 'Metas' }).click()
+      await page.getByRole('link', { name: 'Metas', exact: true }).click()
       await page.getByRole('heading', { name: 'Metas', level: 1 }).waitFor()
       await page.goto(BASE + '/treinos')
       await page.getByRole('button', { name: 'Iniciar' }).first().click()

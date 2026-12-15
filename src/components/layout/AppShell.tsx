@@ -12,6 +12,7 @@ import { BottomNav } from './BottomNav'
 import { DemoBanner } from './DemoBanner'
 import { StorageErrorScreen } from './StorageErrorScreen'
 import { OnboardingPage } from '@/features/onboarding/OnboardingPage'
+import glassScene from '@/assets/workouts/full-4164513.webp'
 
 /** Gate: loading → skeleton · error → recovery screen · first run → onboarding · otherwise the app. */
 export function AppShell() {
@@ -35,6 +36,7 @@ function ReadyShell({ memoryOnly, dropped }: { memoryOnly: boolean; dropped: num
   useStorageErrorToast()
   return (
     <div className="flex min-h-dvh">
+      <div className="glass-scene" style={{ backgroundImage: `url(${glassScene})` }} aria-hidden="true" />
       <a
         href="#conteudo"
         className="fixed left-4 top-4 z-[70] -translate-y-24 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-on-primary focus:translate-y-0"

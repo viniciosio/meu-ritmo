@@ -203,7 +203,7 @@ export default function DashboardPage() {
 
       {/* 3 — Calendar + goals */}
       <div className="grid gap-4 lg:grid-cols-12 lg:gap-6">
-        <Card className="lg:col-span-7 xl:col-span-8">
+        <Card className="min-w-0 lg:col-span-7 xl:col-span-8">
           <div className="p-5 sm:p-6">
             <CardHeader
               title="Esta semana"

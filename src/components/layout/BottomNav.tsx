@@ -22,7 +22,7 @@ export function BottomNav() {
       <NavLink to={to} end={end} className={({ isActive }) => itemCls(isActive)}>
         {({ isActive }) => (
           <>
-            <span className={cn('grid h-7 w-12 place-items-center rounded-full transition-colors', isActive && 'bg-primary/15')}>
+            <span className={cn('grid h-7 w-12 place-items-center rounded-full transition-colors', isActive && 'glass-item-on')}>
               <Icon className="size-5" aria-hidden="true" />
             </span>
             {short}
@@ -35,7 +35,7 @@ export function BottomNav() {
     <>
       <nav
         aria-label="Navegação principal"
-        className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/95 backdrop-blur-md md:hidden"
+        className="glass fixed inset-x-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-30 rounded-[28px] md:hidden"
       >
         <ul className="flex h-16 items-stretch px-1">
           {BOTTOM_LEFT.map((item) => renderItem(item))}
@@ -48,7 +48,7 @@ export function BottomNav() {
             >
               <span
                 className={cn(
-                  'grid size-14 place-items-center rounded-full text-on-primary ring-4 ring-bg transition-transform active:scale-95',
+                  'grid size-14 place-items-center rounded-full text-on-primary shadow-[0_8px_20px_rgba(0,0,0,0.35)] ring-4 ring-bg/70 transition-transform active:scale-95',
                   train.mode === 'continue' ? 'bg-success' : 'bg-primary',
                 )}
               >
@@ -66,7 +66,7 @@ export function BottomNav() {
               aria-haspopup="dialog"
               aria-expanded={moreOpen}
             >
-              <span className={cn('grid h-7 w-12 place-items-center rounded-full', moreActive && 'bg-primary/15')}>
+              <span className={cn('grid h-7 w-12 place-items-center rounded-full', moreActive && 'glass-item-on')}>
                 <MoreHorizontal className="size-5" aria-hidden="true" />
               </span>
               Mais

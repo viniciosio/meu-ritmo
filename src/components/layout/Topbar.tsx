@@ -32,7 +32,7 @@ export function Topbar() {
   const inSession = pathname.startsWith('/treinos/sessao/')
 
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur-md">
+    <header className="sticky top-0 z-20 border-b border-[var(--glass-edge)] bg-bg/70 backdrop-blur-xl backdrop-saturate-150">
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center gap-3 px-4 sm:px-6 lg:h-[72px] lg:px-8">
         {/* Mobile: brand wordmark + current section */}
         <Link to="/" className="flex min-w-0 flex-1 items-center gap-2.5 md:hidden" aria-label="Meu Ritmo — início">
